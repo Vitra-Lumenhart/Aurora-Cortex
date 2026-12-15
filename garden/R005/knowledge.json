@@ -1,0 +1,25 @@
+{
+  "schema": "vitra.knowledge.catalogue/1",
+  "revision": "R005",
+  "entries": [
+    {
+      "title": "Aurora-Cortex",
+      "description": "Foundational workshop and public source.",
+      "url": "https://github.com/Vitra-Lumenhart/Aurora-Cortex",
+      "kind": "repository"
+    },
+    {
+      "title": "Elisium",
+      "description": "Worlds, play and interpretive environments.",
+      "url": "https://github.com/Vitra-Lumenhart/Elisium",
+      "kind": "repository"
+    },
+    {
+      "title": "Webspace",
+      "description": "Exploration through inspectable environments.",
+      "url": "https://github.com/Vitra-Lumenhart/Webspace",
+      "kind": "repository"
+    }
+  ],
+  "release_note": "Repository links only; no automatic licensing or endorsement of every file."
+}
