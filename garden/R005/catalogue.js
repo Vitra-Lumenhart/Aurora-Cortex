@@ -1,0 +1,1 @@
+const q=document.getElementById('find-work');q.addEventListener('input',()=>{const t=q.value.toLowerCase().trim();document.querySelectorAll('.indexline').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(t));});

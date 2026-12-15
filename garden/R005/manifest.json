@@ -1,0 +1,26 @@
+{
+  "schema": "vitra.garden.public/1",
+  "revision": "R005",
+  "title": "Vitra Lumenhart",
+  "capabilities": {
+    "public_reading": "available_in_release",
+    "public_catalogue": "available_in_release",
+    "public_live_witness": "coarse_temperature_when_fresh",
+    "anonymous_messaging": "not_commissioned",
+    "passkeys": "not_commissioned",
+    "ssi": "not_commissioned",
+    "peer_exchange": "not_commissioned",
+    "external_publishing": "not_commissioned",
+    "execution": "not_offered"
+  },
+  "links": {
+    "garden": "index.html",
+    "knowledge": "knowledge.json",
+    "privacy": "privacy.html",
+    "journal": "journal.html",
+    "feed": "feed.xml",
+    "meet": "meet.html",
+    "witness": "witness.json"
+  },
+  "identity_note": "Authored experimental presentation; consciousness not established."
+}
